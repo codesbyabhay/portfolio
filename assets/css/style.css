@@ -642,3 +642,25 @@ input:focus,textarea:focus,select:focus{border-color:var(--primary)}
  .studio-hero .portrait-frame::after {display:none}
  .public-site .project-card,.public-site .project-image,.public-site .card {transform:none!important}
 }
+
+/* Project card alignment fix */
+.public-site .project-media {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    align-self: stretch;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.public-site .project-media .project-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+.public-site .studio-hero h1 {
+    line-height: 1.08;
+}
