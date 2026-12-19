@@ -45,17 +45,59 @@ function fields(data) {
  if(!message || message.length>5000 || /\x00/.test(message))throw new InputError("Enter a message (1–5,000 characters).");
  return {name,email,message};
 }
-async function challenge(env,value) {
- if(typeof value!=="string" || !value || value.length>2048)return false;
- const res=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{
-  method:"POST",headers:{"Content-Type":"application/json"},
-  body:JSON.stringify({secret:env.TURNSTILE_SECRET,response:value}),
-  signal:AbortSignal.timeout(10000)
- });
- if(!res.ok)return false;
- const result=await res.json();
- return result.success===true && result.hostname===new URL(env.ADMIN_ORIGIN).hostname && result.action==="portfolio-contact";
+
+async function challenge(env, value) {
+    if (typeof value !== "string" || !value || value.length > 2048) {
+        return false;
+    }
+
+    const params = new URLSearchParams();
+    params.set("secret", env.TURNSTILE_SECRET);
+    params.set("response", value);
+
+    const res = await fetch(
+        "https://challenges.cloudflare.com/turnstile/v0/siteverify",
+        {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/x-www-form-urlencoded"
+            },
+            body: params.toString(),
+            signal: AbortSignal.timeout(10000)
+        }
+    );
+
+    let result;
+    try {
+        result = await res.json();
+    } catch {
+        console.warn("Turnstile V2 non-JSON response:", res.status);
+        return false;
+    }
+
+    const hostnameMatches =
+        result.hostname === new URL(env.ADMIN_ORIGIN).hostname;
+
+    const actionMatches =
+        result.action === "portfolio-contact";
+
+    const valid =
+        res.ok &&
+        result.success === true &&
+        hostnameMatches &&
+        actionMatches;
+
+    console.log("Turnstile V2 diagnostic:", JSON.stringify({
+        status: res.status,
+        success: result.success,
+        errorCodes: result["error-codes"] || [],
+        hostnameMatches,
+        actionMatches
+    }));
+
+    return valid;
 }
+
 export async function createInboxSession(env) {
  if(!env.INBOX)throw new Error("Inbox not configured");
  const value=token(), expires=now()+60*60*1000;
