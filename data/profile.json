@@ -1,0 +1,85 @@
+{
+  "name": "Abhay Singh",
+  "brand": "CodesByAbhay",
+  "headline": "Full-Stack Developer | IT Trainer | Digital Marketer",
+  "tagline": "Code. Build. Innovate.",
+  "location": "Delhi, India",
+  "email": "codesbyabhay@gmail.com",
+  "website": "https://codesbyabhay.com",
+  "photo": "/portfolio/assets/images/abhay-singh.jpg",
+  "photoAlt": "Abhay Singh",
+  "resume": "/portfolio/assets/documents/Abhay-Singh-Resume.pdf",
+  "heroTitle": "I turn ideas into",
+  "heroAccent": "digital experiences.",
+  "heroIntro": "I'm Abhay Singh, a Full-Stack Developer and Digital Marketer focused on building useful web applications, practical software solutions, and effective digital experiences.",
+  "roles": [
+    "Full-Stack Developer",
+    "IT Trainer",
+    "Digital Marketing Trainer"
+  ],
+  "summary": [
+    "I’m Abhay Singh, a Full-Stack Developer and Digital Marketing Specialist focused on building reliable web applications and helping businesses improve their online presence.",
+    "My technical expertise includes Python, Java, JavaScript, PHP, Laravel, MySQL, MongoDB, HTML5, CSS3, SQL, and backend web development. I also work with Git, GitHub, Linux, Tailwind CSS, JDBC, Java Swing, Java AWT, Tkinter, and other development tools to build practical and efficient applications.",
+    "Alongside software development, I have experience teaching digital marketing, covering SEO, content marketing, social media marketing, Google Ads, Meta Ads, Google Analytics, Google AdSense, email marketing, affiliate marketing, blogging, WordPress, e-commerce, and online marketing strategies.",
+    "I enjoy building software projects, solving programming problems, teaching technical concepts, and creating practical learning resources that help students and developers understand technology through real-world examples.",
+    "I focus on clean code, practical solutions, clear communication and reliable delivery. I enjoy turning ideas into functional digital products and helping businesses strengthen their online presence.",
+    "I also create educational content and develop practical software projects through CodesByAbhay.",
+    "Let’s work together to build useful software and effective digital solutions."
+  ],
+  "coreAreas": [
+    "Full-Stack Development",
+    "Software Development",
+    "Python & Java Development",
+    "Web Development",
+    "PHP & Laravel",
+    "Database Design & Backend Development",
+    "Digital Marketing & SEO",
+    "IT Training & Technical Education",
+    "Coding & Project-Based Learning",
+    "Content Creation"
+  ],
+  "teachingIntro": "I have trained 500+ students in programming, web development, and digital marketing concepts.",
+  "teaching": [
+    {
+      "title": "Practical learning",
+      "description": "Project-based sessions, assignments, assessments, and hands-on lab exercises."
+    },
+    {
+      "title": "Software & web development",
+      "description": "Programming, web technologies, database management, and application development."
+    },
+    {
+      "title": "Digital marketing",
+      "description": "SEO, Google Ads, Meta Ads, Google Analytics, social media marketing, content marketing, and WordPress."
+    }
+  ],
+  "highlights": [
+    {
+      "value": "500+",
+      "label": "Students trained"
+    },
+    {
+      "value": "Full-Stack",
+      "label": "Development"
+    },
+    {
+      "value": "SEO + Ads",
+      "label": "Digital marketing"
+    }
+  ],
+  "homeIntro": "I explore how software, web technologies, and digital strategy can solve real problems.",
+  "homeFocus": [
+    {
+      "title": "Software Development",
+      "description": "Web experiences, application logic, data-driven systems, and practical problem-solving."
+    },
+    {
+      "title": "Digital Marketing",
+      "description": "Content strategy, discoverability, technical SEO, and improving digital experiences."
+    }
+  ],
+  "contactHeading": "Have a project in mind?",
+  "contactIntro": "Share what you want to build or improve.",
+  "contactHelp": "Share the goal, problem, and useful context. Do not submit passwords or sensitive information.",
+  "footerDescription": "Building practical software, teaching technology, and creating effective digital experiences."
+}

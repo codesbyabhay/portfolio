@@ -1,0 +1,79 @@
+{
+  "index": {
+    "title": "Home | CodesByAbhay",
+    "description": "Abhay Singh — Full-Stack Developer, IT Trainer, and Digital Marketing Trainer. Explore software projects, technical skills, and professional experience.",
+    "heading": "Home",
+    "intro": "",
+    "eyebrow": "Home"
+  },
+  "about": {
+    "title": "About Me | CodesByAbhay",
+    "description": "Learn about Abhay Singh and his approach to development and digital marketing.",
+    "heading": "Software, teaching & digital growth.",
+    "intro": "Full-Stack Developer, IT Trainer, and Digital Marketing Trainer.",
+    "eyebrow": "About"
+  },
+  "projects": {
+    "title": "Projects | CodesByAbhay",
+    "description": "Explore manually maintained software projects by Abhay Singh.",
+    "heading": "Projects",
+    "intro": "Explore my software, web, and database projects.",
+    "eyebrow": "Projects"
+  },
+  "skills": {
+    "title": "Skills and Technologies | CodesByAbhay",
+    "description": "Skills and technologies listed for CodesByAbhay.",
+    "heading": "Skills & Technologies",
+    "intro": "Programming, application development, databases, tools, and digital marketing.",
+    "eyebrow": "Skills"
+  },
+  "services": {
+    "title": "Services | CodesByAbhay",
+    "description": "Website development, software, technical SEO, and digital content services.",
+    "heading": "Services",
+    "intro": "Development, digital marketing, and technical training services.",
+    "eyebrow": "Services"
+  },
+  "experience": {
+    "title": "Experience | CodesByAbhay",
+    "description": "Professional experience and teaching background for Abhay Singh.",
+    "heading": "Professional Experience",
+    "intro": "My professional experience in IT training, software education, and student mentoring.",
+    "eyebrow": "Experience"
+  },
+  "education": {
+    "title": "Education and Certifications | CodesByAbhay",
+    "description": "Education and certifications listed for Abhay Singh.",
+    "heading": "Education and Certifications",
+    "intro": "Academic qualifications, professional training, and certifications.",
+    "eyebrow": "Education"
+  },
+  "social-links": {
+    "title": "Social Links | CodesByAbhay",
+    "description": "All supplied CodesByAbhay social, developer, and professional profile links.",
+    "heading": "Social and Professional Links",
+    "intro": "Find my developer, professional, and social profiles in one place.",
+    "eyebrow": "Social Links"
+  },
+  "activity": {
+    "title": "Activity and Insights | CodesByAbhay",
+    "description": "Manually maintained professional milestones and insights.",
+    "heading": "Work, teaching & project highlights",
+    "intro": "Selected work, teaching, and project highlights, updated manually.",
+    "eyebrow": "Activity"
+  },
+  "contact": {
+    "title": "Contact | CodesByAbhay",
+    "description": "Contact Abhay Singh through the CodesByAbhay portfolio.",
+    "heading": "Let's talk about your project",
+    "intro": "Send a message about a project, collaboration, or professional opportunity.",
+    "eyebrow": "Contact"
+  },
+  "404": {
+    "title": "Page Not Found | CodesByAbhay",
+    "description": "The requested portfolio page could not be found.",
+    "heading": "Page Not Found",
+    "intro": "The page may have moved or the link may be incorrect.",
+    "eyebrow": "Page Not Found"
+  }
+}

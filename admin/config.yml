@@ -1,0 +1,1432 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "codesbyabhay/portfolio",
+    "branch": "main",
+    "base_url": "https://codesbyabhay-portfolio-auth.codesbyabhay.workers.dev",
+    "auth_endpoint": "auth",
+    "site_domain": "codesbyabhay.github.io"
+  },
+  "site_url": "https://codesbyabhay.github.io/portfolio/",
+  "display_url": "https://codesbyabhay.github.io/portfolio/",
+  "logo_url": "https://codesbyabhay.github.io/portfolio/assets/images/abhay-singh.jpg",
+  "media_folder": "assets/uploads",
+  "public_folder": "/portfolio/assets/uploads",
+  "publish_mode": "simple",
+  "collections": [
+    {
+      "name": "profile",
+      "label": "Profile & homepage",
+      "description": "Edit your identity, biography, photo, resume, hero, and homepage content.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "profile",
+          "label": "Profile & homepage",
+          "file": "data/profile.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Name",
+              "name": "name",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Brand",
+              "name": "brand",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Headline",
+              "name": "headline",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Tagline",
+              "name": "tagline",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Location",
+              "name": "location",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "name": "email",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Website",
+              "name": "website",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Photo",
+              "name": "photo",
+              "widget": "image",
+              "required": true,
+              "choose_url": false
+            },
+            {
+              "label": "Photo alternative text",
+              "name": "photoAlt",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Resume",
+              "name": "resume",
+              "widget": "file",
+              "required": true,
+              "choose_url": false
+            },
+            {
+              "label": "Herotitle",
+              "name": "heroTitle",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Heroaccent",
+              "name": "heroAccent",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Herointro",
+              "name": "heroIntro",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "label": "Roles",
+              "name": "roles",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "field": {
+                "label": "Value",
+                "name": "value",
+                "widget": "string",
+                "required": true
+              }
+            },
+            {
+              "label": "Summary",
+              "name": "summary",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "field": {
+                "label": "Value",
+                "name": "value",
+                "widget": "string",
+                "required": true
+              }
+            },
+            {
+              "label": "Coreareas",
+              "name": "coreAreas",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "field": {
+                "label": "Value",
+                "name": "value",
+                "widget": "string",
+                "required": true
+              }
+            },
+            {
+              "label": "Teachingintro",
+              "name": "teachingIntro",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "label": "Teaching",
+              "name": "teaching",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "summary": "{{fields.title}}"
+            },
+            {
+              "label": "Highlights",
+              "name": "highlights",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Value",
+                  "name": "value",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Label",
+                  "name": "label",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "summary": "{{fields.label}}"
+            },
+            {
+              "label": "Homeintro",
+              "name": "homeIntro",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "label": "Homefocus",
+              "name": "homeFocus",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                }
+              ],
+              "summary": "{{fields.title}}"
+            },
+            {
+              "label": "Contactheading",
+              "name": "contactHeading",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "label": "Contactintro",
+              "name": "contactIntro",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "label": "Contacthelp",
+              "name": "contactHelp",
+              "widget": "text",
+              "required": true
+            },
+            {
+              "label": "Footerdescription",
+              "name": "footerDescription",
+              "widget": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "projects",
+      "label": "Projects",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "projects",
+          "label": "Projects",
+          "file": "data/projects.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Unique ID",
+                  "name": "id",
+                  "widget": "string",
+                  "required": true,
+                  "pattern": [
+                    "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "Use lowercase words separated by hyphens."
+                  ]
+                },
+                {
+                  "label": "URL slug",
+                  "name": "slug",
+                  "widget": "string",
+                  "required": true,
+                  "pattern": [
+                    "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "Use lowercase words separated by hyphens."
+                  ]
+                },
+                {
+                  "label": "Title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Short description",
+                  "name": "shortDescription",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Full description",
+                  "name": "fullDescription",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Category",
+                  "name": "category",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Technologies",
+                  "name": "technologies",
+                  "widget": "list",
+                  "required": false,
+                  "allow_add": true,
+                  "field": {
+                    "label": "Value",
+                    "name": "value",
+                    "widget": "string",
+                    "required": true
+                  }
+                },
+                {
+                  "label": "Image",
+                  "name": "image",
+                  "widget": "image",
+                  "required": false,
+                  "choose_url": true
+                },
+                {
+                  "label": "Repositoryurl",
+                  "name": "repositoryUrl",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Livedemourl",
+                  "name": "liveDemoUrl",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Features",
+                  "name": "features",
+                  "widget": "list",
+                  "required": false,
+                  "allow_add": true,
+                  "field": {
+                    "label": "Value",
+                    "name": "value",
+                    "widget": "string",
+                    "required": true
+                  }
+                },
+                {
+                  "label": "Challenges",
+                  "name": "challenges",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Role",
+                  "name": "role",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Date",
+                  "name": "date",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Status",
+                  "name": "status",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Show on homepage",
+                  "name": "featured",
+                  "widget": "boolean",
+                  "required": false,
+                  "default": false
+                }
+              ],
+              "summary": "{{fields.title}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "skills",
+      "label": "Skills",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "skills",
+          "label": "Skills",
+          "file": "data/skills.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Category",
+                  "name": "category",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Skills",
+                  "name": "skills",
+                  "widget": "list",
+                  "required": false,
+                  "allow_add": true,
+                  "field": {
+                    "label": "Value",
+                    "name": "value",
+                    "widget": "string",
+                    "required": true
+                  }
+                }
+              ],
+              "summary": "{{fields.category}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "services",
+      "label": "Services",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "services",
+          "label": "Services",
+          "file": "data/services.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Deliverable",
+                  "name": "deliverable",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Technologies",
+                  "name": "technologies",
+                  "widget": "list",
+                  "required": false,
+                  "allow_add": true,
+                  "field": {
+                    "label": "Value",
+                    "name": "value",
+                    "widget": "string",
+                    "required": true
+                  }
+                }
+              ],
+              "summary": "{{fields.title}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "experience",
+      "label": "Experience",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "experience",
+          "label": "Experience",
+          "file": "data/experience.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Role",
+                  "name": "role",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Organization",
+                  "name": "organization",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Dates",
+                  "name": "dates",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Status",
+                  "name": "status",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Location",
+                  "name": "location",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Employment type",
+                  "name": "employment_type",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Url",
+                  "name": "url",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Responsibilities",
+                  "name": "responsibilities",
+                  "widget": "list",
+                  "required": false,
+                  "allow_add": true,
+                  "field": {
+                    "label": "Value",
+                    "name": "value",
+                    "widget": "string",
+                    "required": true
+                  }
+                },
+                {
+                  "label": "Technologies",
+                  "name": "technologies",
+                  "widget": "list",
+                  "required": false,
+                  "allow_add": true,
+                  "field": {
+                    "label": "Value",
+                    "name": "value",
+                    "widget": "string",
+                    "required": true
+                  }
+                }
+              ],
+              "summary": "{{fields.role}} · {{fields.organization}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "education",
+      "label": "Education",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "education",
+          "label": "Education",
+          "file": "data/education.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Qualification",
+                  "name": "qualification",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Institution",
+                  "name": "institution",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Dates",
+                  "name": "dates",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Status",
+                  "name": "status",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Location",
+                  "name": "location",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Url",
+                  "name": "url",
+                  "widget": "string",
+                  "required": false
+                }
+              ],
+              "summary": "{{fields.qualification}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "certifications",
+      "label": "Certifications & languages",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "certifications",
+          "label": "Certifications & languages",
+          "file": "data/certifications.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Url",
+                  "name": "url",
+                  "widget": "string",
+                  "required": false
+                }
+              ],
+              "summary": "{{fields.title}}"
+            },
+            {
+              "label": "Languages",
+              "name": "languages",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "field": {
+                "label": "Value",
+                "name": "value",
+                "widget": "string",
+                "required": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "social-links",
+      "label": "Social links",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "social-links",
+          "label": "Social links",
+          "file": "data/social-links.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Name",
+                  "name": "name",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Url",
+                  "name": "url",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Category",
+                  "name": "category",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Username",
+                  "name": "username",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Icon",
+                  "name": "icon",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Iconurl",
+                  "name": "iconUrl",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Featured",
+                  "name": "featured",
+                  "widget": "boolean",
+                  "required": false,
+                  "default": false
+                },
+                {
+                  "label": "Show on homepage",
+                  "name": "homeFeatured",
+                  "widget": "boolean",
+                  "required": false,
+                  "default": false
+                }
+              ],
+              "summary": "{{fields.name}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "activity",
+      "label": "Activity",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "activity",
+          "label": "Activity",
+          "file": "data/activity.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Items",
+              "name": "items",
+              "widget": "list",
+              "required": false,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "Description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Url",
+                  "name": "url",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Show on homepage",
+                  "name": "featured",
+                  "widget": "boolean",
+                  "required": false,
+                  "default": false
+                }
+              ],
+              "summary": "{{fields.title}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pages",
+      "label": "Page copy & SEO",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "pages",
+          "label": "Page copy & SEO",
+          "file": "data/pages.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Index",
+              "name": "index",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "label": "About",
+              "name": "about",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Projects",
+              "name": "projects",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Skills",
+              "name": "skills",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Services",
+              "name": "services",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Experience",
+              "name": "experience",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Education",
+              "name": "education",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Social Links",
+              "name": "social-links",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Activity",
+              "name": "activity",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "Contact",
+              "name": "contact",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "label": "404",
+              "name": "404",
+              "widget": "object",
+              "required": true,
+              "fields": [
+                {
+                  "label": "Browser / SEO title",
+                  "name": "title",
+                  "widget": "string",
+                  "required": true
+                },
+                {
+                  "label": "SEO description",
+                  "name": "description",
+                  "widget": "text",
+                  "required": true
+                },
+                {
+                  "label": "Page heading",
+                  "name": "heading",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Page intro",
+                  "name": "intro",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "label": "Page label",
+                  "name": "eyebrow",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "label": "Appearance & navigation",
+      "description": "Edit, add, remove, and reorder content, then publish.",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "settings",
+          "label": "Appearance & navigation",
+          "file": "data/settings.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Primary color",
+              "name": "accent",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "blue",
+                "violet",
+                "teal"
+              ]
+            },
+            {
+              "label": "Default theme",
+              "name": "theme",
+              "widget": "select",
+              "required": true,
+              "options": [
+                "system",
+                "light",
+                "dark"
+              ]
+            },
+            {
+              "label": "Navigation",
+              "name": "navigation",
+              "widget": "list",
+              "required": true,
+              "allow_add": true,
+              "fields": [
+                {
+                  "label": "Page",
+                  "name": "page",
+                  "widget": "select",
+                  "required": true,
+                  "options": [
+                    {
+                      "label": "Index",
+                      "value": "index"
+                    },
+                    {
+                      "label": "About",
+                      "value": "about"
+                    },
+                    {
+                      "label": "Projects",
+                      "value": "projects"
+                    },
+                    {
+                      "label": "Skills",
+                      "value": "skills"
+                    },
+                    {
+                      "label": "Services",
+                      "value": "services"
+                    },
+                    {
+                      "label": "Experience",
+                      "value": "experience"
+                    },
+                    {
+                      "label": "Education",
+                      "value": "education"
+                    },
+                    {
+                      "label": "Social Links",
+                      "value": "social-links"
+                    },
+                    {
+                      "label": "Activity",
+                      "value": "activity"
+                    },
+                    {
+                      "label": "Contact",
+                      "value": "contact"
+                    }
+                  ]
+                },
+                {
+                  "label": "Label",
+                  "name": "label",
+                  "widget": "string",
+                  "required": true
+                }
+              ],
+              "summary": "{{fields.label}}"
+            },
+            {
+              "label": "Showactivity",
+              "name": "showActivity",
+              "widget": "boolean",
+              "required": false,
+              "default": true
+            },
+            {
+              "label": "Showhighlights",
+              "name": "showHighlights",
+              "widget": "boolean",
+              "required": false,
+              "default": true
+            },
+            {
+              "label": "Showhomeskills",
+              "name": "showHomeSkills",
+              "widget": "boolean",
+              "required": false,
+              "default": true
+            },
+            {
+              "label": "Showhomesocial",
+              "name": "showHomeSocial",
+              "widget": "boolean",
+              "required": false,
+              "default": true
+            },
+            {
+              "label": "Showhomeservices",
+              "name": "showHomeServices",
+              "widget": "boolean",
+              "required": false,
+              "default": true
+            },
+            {
+              "label": "Showhomeexperience",
+              "name": "showHomeExperience",
+              "widget": "boolean",
+              "required": false,
+              "default": true
+            },
+            {
+              "label": "Showhomeeducation",
+              "name": "showHomeEducation",
+              "widget": "boolean",
+              "required": false,
+              "default": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

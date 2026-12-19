@@ -1,0 +1,24 @@
+name = "codesbyabhay-portfolio-auth"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+ADMIN_ORIGIN = "https://codesbyabhay.github.io"
+REPOSITORY = "codesbyabhay/portfolio"
+# Copy your exact HTTPS Worker origin from Cloudflare, without trailing slash.
+OAUTH_ORIGIN = "https://codesbyabhay-portfolio-auth.codesbyabhay.workers.dev"
+# Replace with the numeric GitHub user ID, not your username.
+OWNER_GITHUB_ID = "211110199"
+# GITHUB_CLIENT_ID and GITHUB_CLIENT_SECRET must be secrets in Cloudflare only.
+
+# Contact notifications: verified sending address (Resend) and your real mailbox.
+MAIL_FROM = "CodesByAbhay Portfolio <onboarding@resend.dev>"
+MAIL_TO = "codesbyabhay@gmail.com"
+TURNSTILE_SITE_KEY = "0x4AAAAAAG3STmlbQhLqFL2S"
+# Set RESEND_API_KEY and TURNSTILE_SECRET using wrangler secret put.
+
+[[d1_databases]]
+binding = "codesbyabhay_contact_inbox"
+database_name = "codesbyabhay-contact-inbox"
+database_id = "b74445db-385a-47a4-bed1-2b8d164e05de"

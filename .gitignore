@@ -1,0 +1,11 @@
+_site/
+__pycache__/
+*.pyc
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+admin/vendor/
+.DS_Store

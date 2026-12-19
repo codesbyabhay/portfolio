@@ -1,0 +1,53 @@
+{
+  "accent": "blue",
+  "theme": "dark",
+  "navigation": [
+    {
+      "page": "index",
+      "label": "Home"
+    },
+    {
+      "page": "about",
+      "label": "About"
+    },
+    {
+      "page": "projects",
+      "label": "Projects"
+    },
+    {
+      "page": "skills",
+      "label": "Skills"
+    },
+    {
+      "page": "services",
+      "label": "Services"
+    },
+    {
+      "page": "experience",
+      "label": "Experience"
+    },
+    {
+      "page": "education",
+      "label": "Education"
+    },
+    {
+      "page": "social-links",
+      "label": "Social Links"
+    },
+    {
+      "page": "activity",
+      "label": "Activity"
+    },
+    {
+      "page": "contact",
+      "label": "Contact"
+    }
+  ],
+  "showActivity": true,
+  "showHighlights": true,
+  "showHomeSkills": true,
+  "showHomeSocial": true,
+  "showHomeServices": true,
+  "showHomeExperience": true,
+  "showHomeEducation": true
+}

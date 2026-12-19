@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "title": "Student training",
+      "description": "Trained 500+ students in programming, web development, and digital marketing concepts.",
+      "url": "",
+      "featured": true
+    },
+    {
+      "title": "Practical training modules",
+      "description": "Designed structured learning modules covering full-stack development and SEO.",
+      "url": "",
+      "featured": true
+    },
+    {
+      "title": "Project mentorship",
+      "description": "Mentored learners through software and web-based projects and practical implementation.",
+      "url": "",
+      "featured": true
+    }
+  ]
+}

@@ -1,45 +1,72 @@
 {
-  "Programming Languages": [
-    "Python",
-    "Java",
-    "JavaScript",
-    "PHP",
-    "C++",
-    "C",
-    "SQL"
-  ],
-  "Full-Stack Development": [
-    "HTML5",
-    "CSS3",
-    "Tailwind CSS",
-    "Laravel",
-    "Web Development",
-    "Back-End Development",
-    "Web Design"
-  ],
-  "Databases": ["MySQL", "MongoDB", "Database Design"],
-  "Software Development & Tools": [
-    "Git",
-    "GitHub",
-    "Linux",
-    "JDBC",
-    "Object-Oriented Programming (OOP)",
-    "Data Structures",
-    "Algorithm Design"
-  ],
-  "Digital Marketing": [
-    "SEO",
-    "Content Marketing",
-    "Social Media Marketing",
-    "Social Media Management",
-    "Google Ads",
-    "Facebook Ads",
-    "Google Analytics",
-    "Google AdSense",
-    "Email Marketing",
-    "Affiliate Marketing",
-    "Blogging",
-    "WordPress",
-    "E-Commerce"
+  "items": [
+    {
+      "category": "Programming Languages",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "PHP",
+        "C++",
+        "C",
+        "SQL"
+      ]
+    },
+    {
+      "category": "Full-Stack Development",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Laravel",
+        "Web Development",
+        "Back-End Development",
+        "Web Design",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Databases",
+      "skills": [
+        "MySQL",
+        "MongoDB",
+        "Database Design"
+      ]
+    },
+    {
+      "category": "Software Development & Tools",
+      "skills": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "JDBC",
+        "Object-Oriented Programming (OOP)",
+        "Data Structures",
+        "Algorithm Design",
+        "System Designing",
+        "Java Swing",
+        "Java AWT",
+        "Tkinter"
+      ]
+    },
+    {
+      "category": "Digital Marketing",
+      "skills": [
+        "SEO",
+        "Content Marketing",
+        "Social Media Marketing",
+        "Social Media Management",
+        "Google Ads",
+        "Facebook Ads",
+        "Google Analytics",
+        "Google AdSense",
+        "Email Marketing",
+        "Affiliate Marketing",
+        "Blogging",
+        "WordPress",
+        "E-Commerce",
+        "Meta Ads"
+      ]
+    }
   ]
 }

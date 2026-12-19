@@ -1,0 +1,107 @@
+{
+  "items": [
+    {
+      "title": "Website Development",
+      "description": "Responsive, accessible websites with clear structure.",
+      "deliverable": "A maintainable layout, core pages, and handover notes.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Landing Page Development",
+      "description": "Focused landing pages for a defined audience and goal.",
+      "deliverable": "A responsive page with clear messaging and calls to action.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Full-Stack Web Applications",
+      "description": "Build application interfaces and supporting logic within an agreed scope.",
+      "deliverable": "An implementation and a complete setup documentation.",
+      "technologies": [
+        "Frontend",
+        "APIs",
+        "backend"
+      ]
+    },
+    {
+      "title": "Database Design and Integration",
+      "description": "Structure data and connect application features to a suitable database.",
+      "deliverable": "Schema planning and integration support.",
+      "technologies": [
+        "SQL",
+        "MySQL"
+      ]
+    },
+    {
+      "title": "API Integration",
+      "description": "Connect applications to an API when access and requirements are supplied.",
+      "deliverable": "A documented integration with appropriate error handling.",
+      "technologies": [
+        "HTTP",
+        "JSON",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Bug Fixing and Maintenance",
+      "description": "Investigate reproducible issues and improve existing functionality.",
+      "deliverable": "Find and Fixing all the bugs and will give a summary of changes.",
+      "technologies": [
+        "Debugging",
+        "Git"
+      ]
+    },
+    {
+      "title": "Technical SEO",
+      "description": "Review technical foundations that affect crawlability and page understanding.",
+      "deliverable": "Analyse all the technical details and Prioritized technical recommendations.",
+      "technologies": [
+        "Metadata",
+        "semantic HTML"
+      ]
+    },
+    {
+      "title": "Performance Optimization",
+      "description": "Identify practical opportunities to improve page loading and responsiveness.",
+      "deliverable": "A prioritized list of changes and implementation where agreed.",
+      "technologies": [
+        "Performance audits",
+        "web fundamentals"
+      ]
+    },
+    {
+      "title": "Digital Marketing",
+      "description": "Plan digital activities around defined audiences and goals.",
+      "deliverable": "A clear plan with agreed deliverables and requirements.",
+      "technologies": [
+        "Campaign planning",
+        "analytics"
+      ]
+    },
+    {
+      "title": "Content and Social Media Strategy",
+      "description": "Plan useful content for relevant channels and audiences.",
+      "deliverable": "A content outline or publishing plan.",
+      "technologies": [
+        "Content planning",
+        "social platforms"
+      ]
+    },
+    {
+      "title": "Technical Training",
+      "description": "Explain software and computer topics with structured examples.",
+      "deliverable": "Learning plan and teaching material agreed for the topic.",
+      "technologies": [
+        "Programming",
+        "web technologies"
+      ]
+    }
+  ]
+}

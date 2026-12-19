@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme-default="dark" data-theme="dark" data-accent="blue">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+ <title>Contact inbox | CodesByAbhay Admin</title>
+ <link rel="stylesheet" href="../assets/css/style.css"><link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+ <script defer src="../assets/js/main.js"></script><script defer src="inbox.js"></script>
+</head>
+<body class="admin-shell">
+ <a class="skip-link" href="#main">Skip to content</a>
+ <header class="site-header"><div class="container header-inner"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>CodesByAbhay Admin</a><div class="header-actions"><a href="./" class="btn btn-outline">Dashboard</a><button data-theme-toggle class="icon-button" type="button" aria-label="Switch theme">☾</button></div></div></header>
+ <main id="main" class="container inbox-main">
+  <div class="inbox-hero"><div><p class="eyebrow">Private workspace</p><h1>Contact inbox</h1><p class="muted">Read and manage enquiries sent from your portfolio.</p></div><div class="button-row"><a class="btn btn-outline" href="editor.html">Manage portfolio</a><button id="logout" type="button" class="btn btn-outline" hidden>Sign out</button></div></div>
+  <section class="card login-card" id="login-panel"><span class="card-icon" aria-hidden="true">▣</span><h2>Owner sign-in</h2><p>Your messages are stored privately. Sign in with the authorized GitHub account to access them.</p><button id="login" class="btn btn-primary" type="button" disabled>Sign in with GitHub →</button><p class="muted" id="login-status" role="status">Checking inbox configuration…</p></section>
+  <div id="inbox-app" hidden>
+   <div class="admin-stats inbox-stats"><div class="stat"><strong id="total-count">0</strong><span>Total enquiries</span></div><div class="stat"><strong id="new-count">0</strong><span>New</span></div><div class="stat"><strong id="read-count">0</strong><span>Read</span></div><div class="stat"><strong id="replied-count">0</strong><span>Replied</span></div><div class="stat"><strong id="archived-count">0</strong><span>Archived</span></div></div>
+   <div class="inbox-toolbar"><label class="input-label">Search enquiries<input id="query" type="search" placeholder="Search by name, email or message…" maxlength="150"></label><label class="input-label">Status<select id="status-filter"><option value="all">All messages</option><option value="new">New</option><option value="read">Read</option><option value="replied">Replied</option><option value="archived">Archived</option></select></label><div class="button-row"><button id="refresh" class="btn btn-outline" type="button">Refresh</button><button id="manual-toggle" class="btn btn-primary" type="button" aria-expanded="false" aria-controls="manual-panel">+ Add enquiry</button></div></div>
+   <p id="inbox-status" class="inbox-notice" role="status">Loading messages…</p>
+   <section id="manual-panel" class="card manual-card" hidden><h2>Record an enquiry</h2><p class="muted">Add a message received outside the portfolio. This does not send an email.</p><form id="manual-form" class="contact-form"><label for="manual-name">Name</label><input id="manual-name" name="name" maxlength="150" required><label for="manual-email">Email</label><input id="manual-email" type="email" name="email" maxlength="254" required><label for="manual-message">Message</label><textarea id="manual-message" name="message" rows="4" maxlength="5000" required></textarea><div class="button-row"><button class="btn btn-primary" type="submit">Save enquiry</button><button id="manual-cancel" class="btn btn-outline" type="button">Cancel</button></div></form></section>
+   <div class="inbox-grid">
+    <section class="inbox-list-panel"><h2>Messages</h2><div id="message-list" class="message-list" aria-label="Contact messages"></div><div class="pagination"><button id="prev" class="btn btn-outline" type="button" disabled>← Previous</button><span id="page-label" class="muted">Page 1</span><button id="next" class="btn btn-outline" type="button" disabled>Next →</button></div></section>
+    <section class="card message-detail" id="detail-panel" aria-label="Selected message"><div id="no-selection"><span class="card-icon" aria-hidden="true">✉</span><h2>Select a message</h2><p class="muted">Open an enquiry to review the original message and update its status.</p></div>
+     <div id="detail-content" hidden><div class="detail-heading"><div><h2 id="detail-name"></h2><p id="detail-email"></p><p id="detail-date" class="muted"></p><span class="badge" id="detail-mail"></span></div><button class="icon-button" id="close-detail" type="button" aria-label="Close message">×</button></div><h3>Original message</h3><div id="detail-message" class="message-text"></div><form id="update-form" class="contact-form"><label for="detail-status">Status</label><select id="detail-status"><option value="new">New</option><option value="read">Read</option><option value="replied">Replied</option><option value="archived">Archived</option></select><label for="detail-notes">Private notes</label><textarea id="detail-notes" rows="4" maxlength="10000" placeholder="Add a follow-up note…"></textarea><button id="save" class="btn btn-primary" type="submit">Save changes</button></form><div class="button-row detail-actions"><a id="reply" class="btn btn-outline" href="mailto:">Reply by email ↗</a><button id="retry" class="btn btn-outline" type="button" hidden>Retry email</button><button id="delete" class="btn btn-danger" type="button">Delete message</button></div></div>
+    </section>
+   </div>
+  </div>
+ </main>
+ <footer class="site-footer"><div class="container footer-bottom"><span>CodesByAbhay • Private contact management</span><a href="../index.html">Return to portfolio ↗</a></div></footer>
+</body>
+</html>
