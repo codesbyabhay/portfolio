@@ -109,6 +109,15 @@
         "Performance and UX improvements"
       ],
       "category": "Web Development"
+    },
+    {
+      "featured": false,
+      "id": "katyayani-properties-full-stack-web-application",
+      "slug": "katyayani-properties-full-stack-web-application",
+      "title": "Katyayani Properties Website",
+      "shortDescription": "Katyayani Properties made with PHP, MySQL, and JavaScript with authentication and administrative features.",
+      "fullDescription": "A full-stack application described in the resume, built with PHP, Laravel, MySQL, and JavaScript.",
+      "category": "Web Development"
     }
   ]
 }
