@@ -1,4 +1,3 @@
-name = "codesbyabhay-portfolio-auth"
 main = "worker.mjs"
 compatibility_date = "2026-01-01"
 workers_dev = true
@@ -19,6 +18,8 @@ TURNSTILE_SITE_KEY = "0x4AAAAAAG3STmlbQhLqFL2S"
 # Set RESEND_API_KEY and TURNSTILE_SECRET using wrangler secret put.
 
 [[d1_databases]]
-binding = "codesbyabhay_contact_inbox"
+binding = "INBOX"
 database_name = "codesbyabhay-contact-inbox"
 database_id = "b74445db-385a-47a4-bed1-2b8d164e05de"
+
+
