@@ -7,7 +7,7 @@
  const widget=document.querySelector("#security-widget");
  let endpoint, widgetID, challenge="", pending=false, previous="", submissionID="";
  const show=(text,state="")=>{status.textContent=text;status.dataset.state=state;};
- const refresh=()=>{submit.disabled=pending||!challenge;submit.textContent=pending?"Sending messageâ€¦":"Send Message â†’";};
+ const refresh=()=>{submit.disabled=pending||!challenge;submit.textContent=pending?"Sending message":"Send Message";};
  function reset(){challenge="";refresh();if(window.turnstile&&widgetID!==undefined)window.turnstile.reset(widgetID);}
  async function setup(){
   try{
@@ -45,7 +45,7 @@
   const fields={name:form.elements.name.value.trim(),email:form.elements.email.value.trim(),message:form.elements.message.value.trim()};
   const signature=JSON.stringify(fields);
   if(previous!==signature){previous=signature;submissionID=crypto.randomUUID();}
-  pending=true;refresh();show("Saving your message and sending an email notificationâ€¦");
+  pending=true;refresh();show("Saving your message and sending an email notification");
   try{
    const response=await fetch(new URL("/api/contact",endpoint),{
     method:"POST",headers:{"Content-Type":"application/json"},credentials:"omit",cache:"no-store",
