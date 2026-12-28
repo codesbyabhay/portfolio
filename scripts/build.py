@@ -160,7 +160,34 @@ class Site:
 
   payload=json.dumps(data,ensure_ascii=True).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
   return f'<script type="application/ld+json">{payload}</script>'
-
+ def analytics_preferences(self):
+  return '''
+<section class="section" data-analytics-preferences
+         aria-label="Analytics preferences" hidden>
+  <div class="container">
+    <div class="card">
+      <h2>Privacy preferences</h2>
+      <p>
+        This website uses optional Google Analytics to understand
+        visitor activity and improve the website experience.
+      </p>
+      <div class="button-row">
+        <button type="button" class="btn btn-primary"
+                data-analytics-accept>
+          Accept Analytics
+        </button>
+        <button type="button" class="btn btn-outline"
+                data-analytics-reject>
+          Decline Analytics
+        </button>
+      </div>
+      <p class="muted" data-analytics-status role="status">
+        Analytics is disabled until you grant permission.
+      </p>
+    </div>
+  </div>
+</section>
+'''
  def base(self,k,body):
   p=self.p; pg=self.pages[k]; current=BASE+('' if k=='index' else page_url(k))
   nav=''.join(link(n['label'],page_url(n['page']),extra=' aria-current="page"' if k==n['page'] else '') for n in self.s['navigation'])
@@ -174,12 +201,14 @@ class Site:
 <link rel="canonical" href="{current}">
 {'<meta name="google-site-verification" content="sEitthFJrONNRYuc6Gc5drs4uini8m4uSoi_NGv8big" />' if k=="index" else ""}
 {self.structured_data(k)}
+{'<script defer src="assets/js/analytics.js"></script>' if k != "404" else ""}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{e(p['brand'])}"><meta property="og:title" content="{e(pg['title'])}"><meta property="og:description" content="{e(pg['description'])}"><meta property="og:url" content="{current}"><meta property="og:image" content="{BASE+local_image(p['photo'],remote=False)}">
 <link rel="stylesheet" href="assets/css/style.css"><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"><script defer src="assets/js/main.js"></script>{'<script defer src="assets/js/contact.js"></script>' if k=="contact" else ""}</head>
 <body id="top" class="public-site page-{e(k)}"><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>{e(p['brand'])}</a><nav class="site-nav" id="site-navigation" data-site-nav aria-label="Main navigation">{nav}</nav><div class="header-actions"><button class="icon-button" data-theme-toggle type="button" aria-label="Switch theme">☾</button><button class="icon-button menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation">☰</button></div></div></header>
 <main id="main">{body}</main>
 <footer class="site-footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>{e(p['brand'])}</a><p>{e(p['footerDescription'])}</p><strong>{e(p['tagline'])}</strong></div><div><h2>Explore</h2><div class="footer-links">{footer}</div></div><div><h2>Connect</h2><div class="footer-links">{socials}{link('Official website ↗',p['website'],ext=True)}{link('Email me',self.mail())}{link('Resume',asset(p['resume'],'resume',{'.pdf'}),extra=' download')}{link('Back to top ↑','#top')}</div></div></div><div class="footer-bottom"><span>© <span data-year>2026</span> {e(p['name'])} · {e(p['brand'])}</span><span>{e(p['tagline'])}</span></div></div></footer>
+{self.analytics_preferences() if k != "404" else ""}
 </body></html>'''
  def cta(self):
   return f'<section class="section"><div class="container"><div class="cta"><div><h2>{e(self.p["contactHeading"])}</h2><p>{t(self.p["contactIntro"])}</p></div>{link("Get in touch →","contact.html","btn btn-primary")}</div></div></section>'
