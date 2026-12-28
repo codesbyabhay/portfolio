@@ -18,18 +18,22 @@ jobs:
   build:
     runs-on: ubuntu-24.04
 
+    outputs:
+      indexnow_urls: ${{ steps.indexnow.outputs.urls }}
+
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
+          package-manager-cache: false
 
       - name: Validate and generate static portfolio
         run: python scripts/build.py
@@ -58,9 +62,20 @@ jobs:
           cp google45dd71e8505e635e.html _site/
           test -s _site/google45dd71e8505e635e.html
 
+      - name: Include IndexNow verification file
+        run: |
+          cp indexnow-key.txt _site/
+          test -s _site/indexnow-key.txt
+
+      - name: Identify changed public URLs
+        id: indexnow
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        run: python scripts/indexnow.py prepare
+
       - name: Upload static artifact
         if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: _site
 
@@ -70,6 +85,7 @@ jobs:
     needs: build
 
     permissions:
+      contents: read
       pages: write
       id-token: write
 
@@ -80,6 +96,17 @@ jobs:
     runs-on: ubuntu-24.04
 
     steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
       - name: Publish
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
+
+      - name: Notify IndexNow of public page changes
+        if: ${{ needs.build.outputs.indexnow_urls != '' && needs.build.outputs.indexnow_urls != '[]' }}
+        continue-on-error: true
+        env:
+          INDEXNOW_URLS: ${{ needs.build.outputs.indexnow_urls }}
+        run: python3 scripts/indexnow.py submit
