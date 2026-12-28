@@ -239,7 +239,7 @@ portfolio/
 │   ├── css/style.css          # one source stylesheet
 │   ├── js/main.js, contact.js
 │   ├── documents/Abhay-Singh-Resume.pdf
-│   ├── images/abhay-singh.jpg, favicon.svg, project-placeholder.svg
+│   ├── images/abhay-singh.webp, favicon.svg, project-placeholder.svg
 │   └── uploads/
 ├── data/                      # authoritative JSON content
 ├── oauth-worker/

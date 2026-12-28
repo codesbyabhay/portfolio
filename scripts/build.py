@@ -172,6 +172,7 @@ class Site:
 <title>{e(pg['title'])}</title><meta name="description" content="{e(pg['description'])}">
 <meta name="theme-color" content="{PALETTES[self.s['accent']]}"><meta name="robots" content="{'noindex' if k=='404' else 'index,follow'}">
 <link rel="canonical" href="{current}">
+{'<meta name="google-site-verification" content="sEitthFJrONNRYuc6Gc5drs4uini8m4uSoi_NGv8big" />' if k=="index" else ""}
 {self.structured_data(k)}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{e(p['brand'])}"><meta property="og:title" content="{e(pg['title'])}"><meta property="og:description" content="{e(pg['description'])}"><meta property="og:url" content="{current}"><meta property="og:image" content="{BASE+local_image(p['photo'],remote=False)}">
 <link rel="stylesheet" href="assets/css/style.css"><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"><script defer src="assets/js/main.js"></script>{'<script defer src="assets/js/contact.js"></script>' if k=="contact" else ""}</head>
