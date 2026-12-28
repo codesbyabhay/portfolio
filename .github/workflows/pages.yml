@@ -1,4 +1,4 @@
-﻿name: Validate and publish portfolio
+name: Validate and publish portfolio
 
 on:
   push:
@@ -22,15 +22,15 @@ jobs:
       indexnow_urls: ${{ steps.indexnow.outputs.urls }}
 
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '22'
           package-manager-cache: false
@@ -75,7 +75,7 @@ jobs:
 
       - name: Upload static artifact
         if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v5.0.1
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
 
@@ -96,13 +96,13 @@ jobs:
     runs-on: ubuntu-24.04
 
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
 
       - name: Publish
         id: deployment
-        uses: actions/deploy-pages@v5.0.1
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
       - name: Notify IndexNow of public page changes
         if: ${{ needs.build.outputs.indexnow_urls != '' && needs.build.outputs.indexnow_urls != '[]' }}
