@@ -44,7 +44,7 @@ test("persist contact before email, prevent duplicate sends, support retry and o
    assert.equal(db.prepare("SELECT message FROM messages WHERE id=?").get(data.id).message,data.message);
    const payload=JSON.parse(options.body);
    assert.deepEqual(payload.to,["codesbyabhay@gmail.com"]);assert.equal(payload.reply_to,data.email);
-   assert.equal(payload.from,env.MAIL_FROM);assert.match(payload.text,/<script>/);
+   assert.equal(payload.from,env.MAIL_FROM);assert.ok(payload.text.includes(data.message));
    assert.equal(options.headers["Idempotency-Key"],"portfolio-contact/"+data.id);
    mailCalls++;
    return failMail?Response.json({error:"simulated mail error"},{status:503}):Response.json({id:"email-accepted-test"});

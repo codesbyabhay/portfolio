@@ -36,7 +36,11 @@ test("allows only matching owner with push access and sends token to fixed origi
   const res=await worker.fetch(request("/callback?code=sample&state="+state,{headers:{Cookie:cookie}}),env);
   const body=await res.text();
   assert.ok(sawVerifier);assert.match(body,/authorization:github:success/);assert.match(body,/mock-owner-token/);
-  assert.match(body,/event.origin !== origin/);assert.match(body,/event.source !== opener/);assert.match(body,/https:\/\/codesbyabhay.github.io/);
+  assert.match(body,/event.origin !== origin/);assert.match(body,/event.source !== opener/);assert.ok(
+  body.includes(
+    `const origin = ${JSON.stringify(env.ADMIN_ORIGIN)};`
+  )
+);
   assert.doesNotMatch(body,/test-secret/);assert.match(res.headers.get("Cache-Control"),/no-store/);
   assert.match(res.headers.get("Set-Cookie"),/Max-Age=0/);
  }finally{globalThis.fetch=original}
