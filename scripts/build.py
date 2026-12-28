@@ -109,6 +109,58 @@ class Site:
  def mail(self):return 'mailto:'+self.p['email']
  def title(self,k):
   p=self.pages[k];return f'<section class="page-heading"><div class="container"><p class="eyebrow">{e(p.get("eyebrow"))}</p><h1>{e(p.get("heading") or p["title"])}</h1><p>{t(p.get("intro"))}</p></div></section>'
+ def structured_data(self,k):
+  if k not in ("index","about"):
+   return ""
+
+  p=self.p
+  personal_platforms={"github","linkedin","instagram","youtube","facebook","x"}
+  same_as=[
+   item["url"] for item in self.items("social-links")
+   if item["name"].casefold() in personal_platforms
+  ]
+
+  person={
+   "@type":"Person",
+   "@id":BASE+"about.html#person",
+   "name":p["name"],
+   "alternateName":p["brand"],
+   "url":BASE+"about.html",
+   "image":BASE+local_image(p["photo"],remote=False),
+   "jobTitle":p["roles"],
+   "description":p["heroIntro"] if k=="index" else p["summary"][0]
+  }
+
+  if same_as:
+   person["sameAs"]=same_as
+
+  if k=="index":
+   data={
+    "@context":"https://schema.org",
+    "@graph":[
+     {
+      "@type":"WebSite",
+      "@id":BASE+"#website",
+      "url":BASE,
+      "name":p["brand"],
+      "publisher":{"@id":person["@id"]}
+     },
+     person
+    ]
+   }
+  else:
+   data={
+    "@context":"https://schema.org",
+    "@type":"ProfilePage",
+    "@id":BASE+"about.html#profilepage",
+    "url":BASE+"about.html",
+    "name":self.pages[k]["title"],
+    "mainEntity":person
+   }
+
+  payload=json.dumps(data,ensure_ascii=True).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
+  return f'<script type="application/ld+json">{payload}</script>'
+
  def base(self,k,body):
   p=self.p; pg=self.pages[k]; current=BASE+('' if k=='index' else page_url(k))
   nav=''.join(link(n['label'],page_url(n['page']),extra=' aria-current="page"' if k==n['page'] else '') for n in self.s['navigation'])
@@ -120,6 +172,7 @@ class Site:
 <title>{e(pg['title'])}</title><meta name="description" content="{e(pg['description'])}">
 <meta name="theme-color" content="{PALETTES[self.s['accent']]}"><meta name="robots" content="{'noindex' if k=='404' else 'index,follow'}">
 <link rel="canonical" href="{current}">
+{self.structured_data(k)}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{e(p['brand'])}"><meta property="og:title" content="{e(pg['title'])}"><meta property="og:description" content="{e(pg['description'])}"><meta property="og:url" content="{current}"><meta property="og:image" content="{BASE+local_image(p['photo'],remote=False)}">
 <link rel="stylesheet" href="assets/css/style.css"><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"><script defer src="assets/js/main.js"></script>{'<script defer src="assets/js/contact.js"></script>' if k=="contact" else ""}</head>
 <body id="top" class="public-site page-{e(k)}"><a class="skip-link" href="#main">Skip to content</a>
