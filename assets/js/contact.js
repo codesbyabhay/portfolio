@@ -54,9 +54,43 @@
    const data=await response.json();
    if(!response.ok||data.saved!==true)throw new Error(data.error||"Message could not be submitted. Please try again.");
    form.reset();
-   show("Your message has been received. Thank you!","success");
-   alert("Thank you! Your message has been received. I'll get back to you as soon as possible.");
-   location.replace("index.html");
+
+show("Your message has been received. Thank you!", "success");
+
+// Track only a successfully saved enquiry.
+try {
+  const consent =
+    localStorage.getItem("codesbyabhay-analytics-consent");
+
+  if (
+    consent === "granted" &&
+    Array.isArray(window.dataLayer) &&
+    window["ga-disable-G-CGZ0MH2H32"] !== true
+  ) {
+    await new Promise((resolve) => {
+      const timeout = setTimeout(resolve, 1000);
+
+      window.dataLayer.push({
+        event: "portfolio_contact_success",
+
+        eventCallback: () => {
+          clearTimeout(timeout);
+          resolve();
+        },
+
+        eventTimeout: 800
+      });
+    });
+  }
+} catch {
+  // Analytics must never interrupt the contact form.
+}
+
+alert(
+  "Thank you! Your message has been received. I'll get back to you as soon as possible."
+);
+
+location.replace("index.html");
   }catch(err){
    show(err.name==="TimeoutError"?"The request timed out. Try again with the same details; your message will not be duplicated.":err.message||"Unable to submit. Please try again.","error");
    pending=false;reset();
