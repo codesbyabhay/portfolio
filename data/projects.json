@@ -21,7 +21,7 @@
       "role": "Full-Stack Developer, UI/UX Designer and Project Architect.",
       "title": "CodesByAbhay – Developer Portfolio",
       "id": "codesbyabhay-developer-portfolio",
-      "image": "/portfolio/assets/uploads/codesbyabhay-–-developer-portfolio.png",
+      "image": "/portfolio/assets/uploads/codesbyabhay-–-developer-portfolio.webp",
       "features": [
         "Professional Profile & Introduction",
         "Dynamic Projects Showcase",
@@ -52,7 +52,7 @@
       "role": "Full-Stack Developer, Database Designer and System Architect.",
       "title": "CodesByAbhay – Learning Management Website",
       "id": "codesbyabhay-learning-management-system",
-      "image": "/portfolio/assets/uploads/codesbyabhay-–-learning-management-website.png",
+      "image": "/portfolio/assets/uploads/codesbyabhay-–-learning-management-website.webp",
       "features": [
         "Structured Courses & Online Lessons",
         "Student Progress Tracking",
@@ -82,7 +82,7 @@
       "role": "Full-Stack Developer and Database Designer.",
       "title": "Library Management System",
       "id": "library-management-system",
-      "image": "",
+      "image": "/portfolio/assets/uploads/library-management-system.webp",
       "features": [
         "Book Inventory Management",
         "Library Member Management",
@@ -112,7 +112,7 @@
       "role": "Full-Stack Developer and Database Designer.",
       "title": "Student Management System",
       "id": "student-management-system",
-      "image": "",
+      "image": "/portfolio/assets/uploads/student-management-system.webp",
       "features": [
         "Student Registration & Profiles",
         "Course & Enrollment Management",
@@ -140,6 +140,7 @@
       "role": "WordPress Developer, Website Designer and Content Manager.",
       "title": "KICE – Katyayani Institute of Computer Education",
       "id": "kice-computers",
+      "image": "/portfolio/assets/uploads/kice-–-katyayani-institute-of-computer-education.webp",
       "features": [
         "Course & Training Program Showcase",
         "Educational Content Management",
@@ -169,6 +170,7 @@
       "role": "WordPress Developer, Elementor Designer and Website Architect.",
       "title": "KICE Corporate Training Website",
       "id": "kice-corporate-training-website",
+      "image": "/portfolio/assets/uploads/kice-corporate-training-website.webp",
       "features": [
         "Corporate Training Programs",
         "Customized Training Solutions",
@@ -195,6 +197,7 @@
       "role": "Full-Stack Developer, Database Designer and UI/UX Designer.",
       "title": "Katyayani Properties Website",
       "id": "katyayani-properties-website",
+      "image": "/portfolio/assets/uploads/katyayani-properties-website.webp",
       "features": [
         "Property Listings & Categories",
         "Property Images & Galleries",
