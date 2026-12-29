@@ -3,31 +3,6 @@
     {
       "dates": "September 2026 – Present",
       "technologies": [
-        "Python",
-        "Java",
-        "Full-Stack Development",
-        "JavaScript",
-        "Databases",
-        " Google Ads   Value Digital MarketingSEO",
-        "Google Ads",
-        "Digital Marketing"
-      ],
-      "responsibilities": [
-        "Teach programming, full-stack web development, digital marketing, and core computer science concepts through practical, project-based learning.",
-        "Train students in Python, Java, JavaScript, front-end and back-end development, databases, and modern development tools.",
-        "Guide students in SEO, social media marketing, Google Ads, content marketing, web analytics, and online branding.",
-        "Help learners build real-world projects, develop problem-solving skills, and gain practical experience with industry-relevant tools."
-      ],
-      "employment_type": "Full-time",
-      "url": "https://www.linkedin.com/company/135146549/",
-      "status": "Current role",
-      "organization": "Katyayani Institute of Computer Education (KICE)",
-      "location": "Ghaziabad, Uttar Pradesh, India · On-site",
-      "role": "IT Trainer"
-    },
-    {
-      "dates": "September 2026 – Present",
-      "technologies": [
         "Meta Business Suite",
         "Meta Ads Manager",
         "Google Ads",
@@ -51,6 +26,31 @@
       "organization": "Katyayani Institute of Computer Education (KICE)",
       "location": "Ghaziabad, Uttar Pradesh, India · On-site",
       "role": "Social Media Manager & Digital Marketing Specialist"
+    },
+    {
+      "dates": "September 2026 – Present",
+      "technologies": [
+        "Python",
+        "Java",
+        "Full-Stack Development",
+        "JavaScript",
+        "Databases",
+        " Google Ads   Value Digital MarketingSEO",
+        "Google Ads",
+        "Digital Marketing"
+      ],
+      "responsibilities": [
+        "Teach programming, full-stack web development, digital marketing, and core computer science concepts through practical, project-based learning.",
+        "Train students in Python, Java, JavaScript, front-end and back-end development, databases, and modern development tools.",
+        "Guide students in SEO, social media marketing, Google Ads, content marketing, web analytics, and online branding.",
+        "Help learners build real-world projects, develop problem-solving skills, and gain practical experience with industry-relevant tools."
+      ],
+      "employment_type": "Full-time",
+      "url": "https://www.linkedin.com/company/135146549/",
+      "status": "Current role",
+      "organization": "Katyayani Institute of Computer Education (KICE)",
+      "location": "Ghaziabad, Uttar Pradesh, India · On-site",
+      "role": "IT Trainer"
     },
     {
       "dates": "December 2025 – August 2026",
@@ -99,6 +99,35 @@
     {
       "dates": "May 2025 – Present",
       "technologies": [
+        "Meta Business Suite",
+        "Meta Ads Manager",
+        "Google Ads",
+        "Google Analytics",
+        "Google Search Console",
+        "Canva",
+        "SEO",
+        "Social Media Marketing",
+        "Content Marketing",
+        "Email Marketing"
+      ],
+      "responsibilities": [
+        "Manage social media accounts for part-time clients and help businesses establish and strengthen their online presence.",
+        "Develop digital marketing strategies, social media content calendars, brand communication plans, and promotional campaigns.",
+        "Create and manage social media content, including graphics, captions, promotional creatives, educational posts, and marketing materials.",
+        "Plan, launch, and optimize paid advertising campaigns through Meta Ads and Google Ads to improve audience reach, lead generation, and campaign performance.",
+        "Implement SEO strategies, content marketing, website optimization, and online branding activities to improve digital visibility.",
+        "Track marketing performance using analytics tools, evaluate campaign results, and identify opportunities for improvement."
+      ],
+      "employment_type": "Freelance / Part-time",
+      "url": "https://linkedin.com/in/codesbyabhay/",
+      "status": "Current role",
+      "organization": "Self-Employed",
+      "location": "Remote",
+      "role": "Freelance Digital Marketing & Social Media Manager"
+    },
+    {
+      "dates": "May 2025 – Present",
+      "technologies": [
         "HTML5",
         "CSS3",
         "JavaScript",
@@ -125,35 +154,6 @@
       "organization": "Self-Employed",
       "location": "Remote",
       "role": "Freelance Software Developer & Full-Stack Developer"
-    },
-    {
-      "dates": "May 2025 – Present",
-      "technologies": [
-        "Meta Business Suite",
-        "Meta Ads Manager",
-        "Google Ads",
-        "Google Analytics",
-        "Google Search Console",
-        "Canva",
-        "SEO",
-        "Social Media Marketing",
-        "Content Marketing",
-        "Email Marketing"
-      ],
-      "responsibilities": [
-        "Manage social media accounts for part-time clients and help businesses establish and strengthen their online presence.",
-        "Develop digital marketing strategies, social media content calendars, brand communication plans, and promotional campaigns.",
-        "Create and manage social media content, including graphics, captions, promotional creatives, educational posts, and marketing materials.",
-        "Plan, launch, and optimize paid advertising campaigns through Meta Ads and Google Ads to improve audience reach, lead generation, and campaign performance.",
-        "Implement SEO strategies, content marketing, website optimization, and online branding activities to improve digital visibility.",
-        "Track marketing performance using analytics tools, evaluate campaign results, and identify opportunities for improvement."
-      ],
-      "employment_type": "Freelance / Part-time",
-      "url": "https://linkedin.com/in/codesbyabhay/",
-      "status": "Current role",
-      "organization": "Self-Employed",
-      "location": "Remote",
-      "role": "Freelance Digital Marketing & Social Media Manager"
     }
   ]
 }
