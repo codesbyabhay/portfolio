@@ -169,6 +169,13 @@
       "role": "WordPress Developer, Elementor Designer and Website Architect.",
       "title": "KICE Corporate Training Website",
       "id": "kice-corporate-training-website",
+      "features": [
+        "Corporate Training Programs",
+        "Customized Training Solutions",
+        "Industry-Specific Learning Solutions",
+        "Trainers and Faculty Profiles",
+        "Events, Resources and Career Information"
+      ],
       "category": "Corporate Website / WordPress Development"
     },
     {
