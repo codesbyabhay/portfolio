@@ -19,19 +19,14 @@
     "/portfolio/contact.html"
   ]);
 
-  // Only track approved public production pages.
   if (
     location.hostname !== "codesbyabhay.github.io" ||
     !allowedPages.has(location.pathname)
-  ) {
-    return;
-  }
+  ) return;
 
   const preferences = document.querySelector(
     "[data-analytics-preferences]"
   );
-
-  if (!preferences) return;
 
   const accept = document.querySelector(
     "[data-analytics-accept]"
@@ -45,7 +40,7 @@
     "[data-analytics-status]"
   );
 
-  if (!accept || !decline || !status) return;
+  if (!preferences || !accept || !decline || !status) return;
 
   let loaded = false;
 
@@ -54,6 +49,11 @@
     ad_storage: "denied",
     ad_user_data: "denied",
     ad_personalization: "denied"
+  };
+
+  const granted = {
+    ...denied,
+    analytics_storage: "granted"
   };
 
   function getConsent() {
@@ -69,33 +69,29 @@
       localStorage.setItem(CONSENT_KEY, value);
       return true;
     } catch {
-      status.textContent =
-        "Your preference could not be saved.";
       return false;
     }
   }
 
+  window.dataLayer = window.dataLayer || [];
+
+  window.gtag = function () {
+    window.dataLayer.push(arguments);
+  };
+
+  // Default privacy settings before loading Google tags.
+  window.gtag("consent", "default", denied);
+
   function loadAnalytics() {
-    if (loaded || getConsent() !== "granted") return;
+    if (loaded) return;
 
     loaded = true;
-
     window[`ga-disable-${GA_ID}`] = false;
 
-    window.dataLayer = window.dataLayer || [];
-
-    window.gtag = function () {
-      window.dataLayer.push(arguments);
-    };
-
-    window.gtag("consent", "default", denied);
-
-    window.gtag("consent", "update", {
-      ...denied,
-      analytics_storage: "granted"
+    window.dataLayer.push({
+      "gtm.start": Date.now(),
+      event: "gtm.js"
     });
-
-    window.gtag("js", new Date());
 
     const script = document.createElement("script");
 
@@ -103,40 +99,58 @@
     script.src =
       `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
 
-    script.addEventListener("error", () => {
+    script.onerror = () => {
       status.textContent =
         "Analytics is temporarily unavailable.";
-    });
+    };
 
     document.head.appendChild(script);
-
-    status.textContent = "Analytics allowed.";
   }
 
   accept.addEventListener("click", () => {
-    if (saveConsent("granted")) {
-      loadAnalytics();
-    }
+    const saved = saveConsent("granted");
+
+    window[`ga-disable-${GA_ID}`] = false;
+    window.gtag("consent", "update", granted);
+
+    loadAnalytics();
+
+    status.textContent = saved
+      ? "Analytics allowed."
+      : "Analytics allowed for this page only.";
   });
 
   decline.addEventListener("click", () => {
-    if (!saveConsent("denied")) return;
+    const saved = saveConsent("denied");
 
+    window.gtag("consent", "update", denied);
     window[`ga-disable-${GA_ID}`] = true;
 
-    status.textContent = "Analytics disabled.";
+    status.textContent = saved
+      ? "Analytics disabled."
+      : "Analytics disabled for this page only.";
 
-    if (loaded) {
-      window.gtag("consent", "update", denied);
-      location.reload();
-    }
+    if (loaded && saved) location.reload();
   });
 
   preferences.hidden = false;
 
-  if (getConsent() === "granted") {
+  const preference = getConsent();
+
+  if (preference === "granted") {
+    window.gtag("consent", "update", granted);
     loadAnalytics();
-  } else if (getConsent() === "denied") {
+
+    status.textContent = "Analytics allowed.";
+  } else if (preference === "denied") {
+    window[`ga-disable-${GA_ID}`] = true;
+
     status.textContent = "Analytics disabled.";
+  } else {
+    // Automatically initialize cookieless measurement.
+    loadAnalytics();
+
+    status.textContent =
+      "Limited analytics active. Analytics cookies are disabled.";
   }
 })();

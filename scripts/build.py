@@ -168,8 +168,10 @@ class Site:
     <div class="card">
       <h2>Privacy preferences</h2>
       <p>
-        This website uses optional Google Analytics to understand
-        visitor activity and improve the website experience.
+        This website uses Google Analytics to understand visitor activity
+        and improve the website experience. Limited cookieless measurement
+        may occur before you make a choice. You can accept or decline
+        analytics at any time.
       </p>
       <div class="button-row">
         <button type="button" class="btn btn-primary"
@@ -182,7 +184,7 @@ class Site:
         </button>
       </div>
       <p class="muted" data-analytics-status role="status">
-        Analytics is disabled until you grant permission.
+        Analytics cookies are disabled until you grant permission.
       </p>
     </div>
   </div>
