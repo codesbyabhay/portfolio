@@ -1,123 +1,201 @@
 {
   "items": [
     {
-      "shortDescription": "Java, MySQL, and JDBC with authentication, student management, issue/return tracking, and reporting.",
-      "liveDemoUrl": "",
-      "repositoryUrl": "",
-      "technologies": [
-        "Java",
-        "MySQL",
-        "Swing",
-        "JDBC"
-      ],
-      "slug": "library-management-system",
-      "fullDescription": "A Java desktop application using MySQL and JDBC to automate library operations and manage records.",
-      "featured": true,
-      "date": "",
-      "challenges": "",
-      "role": "Developer",
-      "title": "Library Management System",
-      "id": "library-management-system",
-      "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900&auto=format&fit=crop&q=80",
-      "features": [
-        "Authentication",
-        "Student management",
-        "Book issue/return tracking",
-        "Reporting",
-        "MySQL database integration"
-      ],
-      "category": "Desktop Applications"
-    },
-    {
-      "shortDescription": "A database-driven Java application for student records and academic information, with CRUD operations.",
-      "liveDemoUrl": "",
-      "repositoryUrl": "",
-      "technologies": [
-        "Java",
-        "MySQL",
-        "Swing",
-        "JDBC"
-      ],
-      "slug": "student-management-system",
-      "fullDescription": "A Java, MySQL, and JDBC application focused on organizing student information and improving record accessibility.",
-      "featured": true,
-      "date": "",
-      "challenges": "",
-      "role": "Developer",
-      "title": "Student Management System",
-      "id": "student-management-system",
-      "image": "https://images.unsplash.com/photo-1687603917313-ccae1a289a9d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-      "features": [
-        "Student records",
-        "CRUD operations",
-        "Database integration",
-        "Academic information management"
-      ],
-      "category": "Desktop Applications"
-    },
-    {
-      "shortDescription": "KICE Corporate Website made with PHP, MySQL, and JavaScript with authentication and administrative features.",
-      "liveDemoUrl": "",
-      "repositoryUrl": "",
-      "technologies": [
-        "PHP",
-        "Laravel",
-        "MySQL",
-        "JavaScript"
-      ],
-      "slug": "kice-corporate-full-stack-web-application",
-      "fullDescription": "A full-stack application described in the resume, built with PHP, Laravel, MySQL, and JavaScript.",
-      "featured": true,
-      "date": "",
-      "challenges": "",
-      "role": "Developer",
-      "title": "KICE Corporate Website",
-      "id": "kice-corporate-full-stack-web-application",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=80",
-      "features": [
-        "Authentication",
-        "Database integration",
-        "CRUD functionality",
-        "Administrative features",
-        "Responsive interface"
-      ],
-      "category": "Web Development"
-    },
-    {
-      "shortDescription": "Responsive portfolio website showcasing projects, skills, certifications, and achievements.",
+      "shortDescription": "A modern, responsive developer portfolio showcasing professional skills, projects, experience, education, services and technical expertise through a dynamic, CMS-powered platform.",
       "liveDemoUrl": "https://codesbyabhay.github.io/portfolio/",
       "repositoryUrl": "",
       "technologies": [
         "HTML5",
         "CSS3",
         "JavaScript",
-        "Responsive Design"
+        "JSON",
+        "Python 3",
+        "Git",
+        "GitHub Pages"
       ],
-      "slug": "personal-portfolio-website",
-      "fullDescription": "A responsive portfolio built with HTML5, CSS3, and JavaScript, with a focus on mobile-friendly layouts and user experience.",
+      "slug": "codesbyabhay-developer-portfolio",
+      "fullDescription": "CodesByAbhay Developer Portfolio is a professionally designed personal portfolio platform developed to establish a strong digital presence and showcase software development expertise. The platform presents professional information, technical skills, development projects, work experience, educational background, services and social media profiles in a structured and accessible format.\n\nThe website is built using HTML5, CSS3, JavaScript and JSON, with a Python-based static site generation workflow. Its modular architecture separates content from presentation, making it easier to maintain, update and expand the website without manually editing every generated page.\n\nThe platform includes dedicated sections for the developer's introduction, profile, skills, projects, services, experience, education, social links and contact information. It also incorporates responsive layouts, interactive elements, search-engine-friendly page structures and reusable components.\n\nA content management workflow supports the management of website sections, project information, profile details and other content. The build system generates optimized static pages suitable for deployment through GitHub Pages.\n\nThe project demonstrates practical expertise in frontend engineering, UI development, static site generation, content architecture, SEO, responsive web design and deployment workflows.",
       "featured": true,
       "date": "",
-      "challenges": "",
-      "role": "Designer and developer",
-      "title": "Personal Portfolio Website",
-      "id": "personal-portfolio-website",
-      "image": "https://images.pexels.com/photos/34140/pexels-photo.jpg",
+      "challenges": "Designing a scalable portfolio architecture that separates content from presentation while maintaining consistent layouts across multiple pages. Implementing a Python-based build system, reusable components, structured JSON content, responsive layouts and automated page generation required careful coordination between frontend and build-time functionality.",
+      "role": "Full-Stack Developer, UI/UX Designer and Project Architect.",
+      "title": "CodesByAbhay – Developer Portfolio",
+      "id": "codesbyabhay-developer-portfolio",
+      "image": "/portfolio/assets/uploads/codesbyabhay-–-developer-portfolio.png",
       "features": [
-        "Responsive layout",
-        "Project showcase",
-        "Skills and certifications",
-        "Performance and UX improvements"
+        "Professional Profile & Introduction",
+        "Dynamic Projects Showcase",
+        "Modular Content Management",
+        "Responsive Design & Interactive UI",
+        "SEO & Static Site Generation"
       ],
       "category": "Web Development"
     },
     {
-      "featured": false,
-      "id": "katyayani-properties-full-stack-web-application",
-      "slug": "katyayani-properties-full-stack-web-application",
+      "shortDescription": "A comprehensive online learning platform designed to deliver programming courses, interactive lessons, quizzes, assignments, learning resources and student progress tracking through a centralized learning management system.",
+      "liveDemoUrl": "https://codesbyabhay.com",
+      "repositoryUrl": "",
+      "technologies": [
+        "Core PHP 8.2",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap",
+        "AJAX"
+      ],
+      "slug": "codesbyabhay-learning-management-system",
+      "fullDescription": "CodesByAbhay Learning Management Website is a planned educational platform designed to provide structured online learning experiences for students, developers and technology enthusiasts. The platform aims to make technical education accessible through organized courses, practical lessons, learning resources and interactive assessments.\n\nThe system is planned using Core PHP 8.2 and MySQL, with a responsive frontend developed using HTML, CSS and JavaScript. It will provide separate interfaces for students and administrators, supported by authentication, role-based access and database-driven content management.\n\nStudents will be able to register, log in, explore courses, enroll in learning programs, access lessons, download notes, bookmark important content and track their learning progress. Interactive quizzes and assignments will help evaluate knowledge and practical understanding.\n\nThe platform will also include course completion tracking, downloadable certificates, lesson management, search functionality, comments and administrative controls. Administrators will be able to manage courses, categories, lessons, students, quizzes, assignments, certificates and other learning resources.\n\nThe long-term objective is to build a complete technical education ecosystem covering programming, web development, databases, software engineering, AI/ML, DevOps and other technology domains.",
+      "featured": true,
+      "date": "",
+      "challenges": "Designing a complete learning management architecture that supports students, administrators, courses, lessons, assessments and progress tracking. Managing relational database structures, authentication, permissions, course enrollment, assessment evaluation and certificate generation while maintaining a secure and scalable application.",
+      "role": "Full-Stack Developer, Database Designer and System Architect.",
+      "title": "CodesByAbhay – Learning Management Website",
+      "id": "codesbyabhay-learning-management-system",
+      "image": "/portfolio/assets/uploads/codesbyabhay-–-learning-management-website.png",
+      "features": [
+        "Structured Courses & Online Lessons",
+        "Student Progress Tracking",
+        "Interactive Quizzes & Assignments",
+        "Bookmarks & Downloadable Notes",
+        "Certificates & Course Completion"
+      ],
+      "category": "Learning Management System"
+    },
+    {
+      "shortDescription": "A database-driven library management application designed to simplify book inventory, member registration, book issuing, returns, availability tracking and library administration.",
+      "liveDemoUrl": "",
+      "repositoryUrl": "",
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "slug": "library-management-system",
+      "fullDescription": "Library Management System is a software application designed to digitize and simplify the daily operations of libraries in educational institutions, schools, colleges and other organizations.\n\nThe application provides a centralized platform for managing books, library members, borrowing activities and inventory records. It reduces manual paperwork and helps librarians maintain accurate information about books, availability and transactions.\n\nThe system includes book registration, categorization, author information, publisher details, ISBN records and inventory management. Library administrators can register members, maintain borrower records, issue books and process returned books.\n\nThe application can also support due-date tracking, overdue identification, fine calculations, transaction history and search functionality. Administrative dashboards and reports provide an overview of library inventory, issued books, returned books and member activities.\n\nThe project demonstrates practical database design, CRUD operations, application logic, data validation and the development of management-oriented software.",
+      "featured": true,
+      "date": "",
+      "challenges": "Designing relational database structures for books, authors, categories, members and borrowing transactions. Maintaining accurate inventory quantities, preventing invalid borrowing operations, tracking book availability and ensuring consistency during issue and return operations.",
+      "role": "Full-Stack Developer and Database Designer.",
+      "title": "Library Management System",
+      "id": "library-management-system",
+      "image": "",
+      "features": [
+        "Book Inventory Management",
+        "Library Member Management",
+        "Book Issue & Return Management",
+        "Due Dates & Overdue Tracking",
+        "Inventory & Transaction Reports"
+      ],
+      "category": "Software Development"
+    },
+    {
+      "shortDescription": "A centralized student administration platform designed to manage student profiles, academic records, attendance, courses, examinations and institutional information efficiently.",
+      "liveDemoUrl": "https://codesbyabhay.github.io/portfolio/",
+      "repositoryUrl": "",
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "slug": "student-management-system",
+      "fullDescription": "Student Management System is a software application designed to simplify student administration and academic record management for educational institutions, schools, colleges and computer training institutes.\n\nThe system provides a centralized database for storing and managing student information, including personal details, contact information, enrollment records, course information and academic history.\n\nAdministrators can register new students, update student profiles, manage course enrollment and maintain academic records. The application can also include attendance management, examination records, marks management and performance reporting.\n\nA structured dashboard helps administrators access important student information, monitor academic activities and generate reports. Search, filtering and organized record management make it easier to retrieve information and reduce repetitive administrative work.\n\nThe system is designed around a modular architecture so that additional functionalities such as fee management, student notifications, batch management and certificate records can be incorporated as the application evolves.",
+      "featured": true,
+      "date": "",
+      "challenges": "Creating a structured database for student profiles, courses, enrollment and academic records. Maintaining relationships between student information and academic activities while implementing reliable CRUD operations, validation, search, filtering and accurate reporting.",
+      "role": "Full-Stack Developer and Database Designer.",
+      "title": "Student Management System",
+      "id": "student-management-system",
+      "image": "",
+      "features": [
+        "Student Registration & Profiles",
+        "Course & Enrollment Management",
+        "Attendance Management",
+        "Academic & Examination Records",
+        "Student Performance Reports"
+      ],
+      "category": "Software Development / Student Administration"
+    },
+    {
+      "shortDescription": "A professional WordPress-based educational website developed for Katyayani Institute of Computer Education to showcase computer training programs, courses, institutional information and student enquiry services through a responsive digital platform.",
+      "liveDemoUrl": "https://kicecomputers.com",
+      "technologies": [
+        "WordPress",
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "slug": "kice-computers",
+      "fullDescription": "KICE – Katyayani Institute of Computer Education is a WordPress-based educational website designed to establish and manage the institute's online presence.\n\nThe website provides a centralized platform for students, job seekers and working professionals to explore computer education programs, discover specialized training courses and learn about the institute's educational services.\n\nDeveloped using WordPress, the website features a structured content management system that makes it easier to manage website pages, course information, educational content, images and promotional materials without manually editing website source code.\n\nThe platform includes dedicated sections for institute information, training programs, course categories, featured courses, faculty information, certifications, blog articles and contact details.\n\nIts responsive design ensures accessibility across desktop computers, tablets and smartphones. The website also focuses on search engine optimization, organized navigation, course discoverability and student enquiry generation.\n\nThe project demonstrates practical experience in WordPress website development, theme customization, content management, website design, SEO implementation and educational business website management.",
+      "featured": true,
+      "challenges": "Organizing a large amount of educational content into a structured and user-friendly website architecture. Maintaining consistent visual branding, managing multiple course categories, improving content discoverability and creating an effective student enquiry experience while maintaining website responsiveness and SEO-friendly page structures.",
+      "role": "WordPress Developer, Website Designer and Content Manager.",
+      "title": "KICE – Katyayani Institute of Computer Education",
+      "id": "kice-computers",
+      "features": [
+        "Course & Training Program Showcase",
+        "Educational Content Management",
+        "Faculty & Institute Information",
+        "SEO & Search-Friendly Pages",
+        "Responsive WordPress Website"
+      ],
+      "category": "WordPress Website Development"
+    },
+    {
+      "shortDescription": "A professional WordPress-based corporate training website designed to showcase corporate learning programs, customized training solutions, industry-specific services, professional development opportunities and business training services.",
+      "liveDemoUrl": "https://kicecorporate.com",
+      "technologies": [
+        "WordPress",
+        "Elementor",
+        "Neve Theme",
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "slug": "kice-corporate-training-website",
+      "fullDescription": "KICE Corporate Training Website is a professional corporate website developed to establish a dedicated digital presence for corporate learning, employee development and organizational training solutions.\n\nThe website is built using WordPress, Elementor and the Neve theme, providing a flexible content management environment and a customizable design structure for presenting corporate training services.\n\nThe platform is designed to help businesses, organizations and corporate clients explore available training programs, understand customized learning solutions and connect with the organization for their professional training requirements.\n\nThe website includes dedicated sections for Home, About, Training Programs, Corporate Training, Customized Programs, Delivery Formats, Industries and Solutions, Trainers and Faculty, Resources, Events and Careers.\n\nIts visual identity follows a professional navy-blue, gold and white color scheme, creating a consistent business-oriented appearance across website pages.\n\nThe website architecture focuses on organized service presentation, responsive layouts, professional content management, search-engine-friendly page structures and business enquiry generation.\n\nWordPress provides the content management foundation, while Elementor supports visual page building and layout customization. The Neve theme provides the underlying website theme and responsive design framework.\n\nThe project demonstrates practical experience in WordPress development, Elementor customization, theme configuration, website architecture, corporate branding, responsive web design and business website management.",
+      "featured": true,
+      "challenges": "Designing a comprehensive corporate website architecture capable of presenting multiple training services, customized programs and industry-specific solutions. Configuring WordPress, Elementor and Neve to maintain consistent branding, reusable page layouts, responsive functionality and an organized content management structure.",
+      "role": "WordPress Developer, Elementor Designer and Website Architect.",
+      "title": "KICE Corporate Training Website",
+      "id": "kice-corporate-training-website",
+      "category": "Corporate Website / WordPress Development"
+    },
+    {
+      "shortDescription": "A professional real estate consultancy website designed to showcase residential and land properties, including plots, villas, flats and farm properties, with property listings, detailed information and customer enquiry facilities.",
+      "technologies": [
+        "Core PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "slug": "katyayani-properties-website",
+      "fullDescription": "Katyayani Properties Website is a real estate consultancy platform designed to establish a professional online presence for property brokerage and consultation services.\n\nThe website focuses on presenting available property opportunities through an organized and user-friendly interface. It helps prospective buyers explore different property categories, review property information and contact the consultancy for assistance.\n\nThe platform is designed around four primary property categories: plots, villas, flats and farms. Each property listing can include a title, description, location, pricing information, photographs, property specifications and enquiry details.\n\nThe website architecture includes essential pages such as Home, About, Properties and Contact. Visitors can browse available properties, explore individual property details and submit enquiries for further information.\n\nThe application is planned using Core PHP and MySQL, with an administrative dashboard for managing property listings and website content. Administrators will be able to add, edit and remove property records, upload property images and maintain listing information.\n\nAdditional functionality includes property search and filtering, interactive maps, WhatsApp integration and enquiry management to improve the overall property discovery experience.\n\nThe platform is intended to support independent real estate brokerage and consultancy operations rather than property construction or development activities.",
+      "featured": true,
+      "challenges": "Designing a property-focused database structure capable of managing multiple property categories, specifications, images and location details. Developing a secure administrative dashboard, implementing property CRUD operations, handling image uploads and creating an intuitive browsing and enquiry experience for prospective customers.",
+      "role": "Full-Stack Developer, Database Designer and UI/UX Designer.",
       "title": "Katyayani Properties Website",
-      "shortDescription": "Katyayani Properties made with PHP, MySQL, and JavaScript with authentication and administrative features.",
-      "fullDescription": "A full-stack application described in the resume, built with PHP, Laravel, MySQL, and JavaScript.",
-      "category": "Web Development"
+      "id": "katyayani-properties-website",
+      "features": [
+        "Property Listings & Categories",
+        "Property Images & Galleries",
+        "Property Search & Filtering",
+        "Location & Map Integration",
+        "Customer Enquiries & WhatsApp Integration"
+      ],
+      "category": "Real Estate / Business Website"
     }
   ]
 }
