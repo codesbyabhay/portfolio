@@ -2,106 +2,63 @@
   "items": [
     {
       "title": "Website Development",
-      "description": "Responsive, accessible websites with clear structure.",
-      "deliverable": "A maintainable layout, core pages, and handover notes.",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ]
+      "description": "Design and develop responsive, modern, and user-friendly websites that provide seamless experiences across desktop, tablet, and mobile devices. Focus on clean layouts, intuitive navigation, accessibility, and performance.",
+      "deliverable": "- Responsive business and portfolio websites\n- Landing pages and multi-page websites\n- Modern UI layouts and navigation\n- Cross-browser compatibility\n- Mobile-friendly designs\n- Website deployment and configuration"
     },
     {
-      "title": "Landing Page Development",
-      "description": "Focused landing pages for a defined audience and goal.",
-      "deliverable": "A responsive page with clear messaging and calls to action.",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ]
+      "title": "Full-Stack Web Development",
+      "description": "Develop complete web applications by combining frontend interfaces, backend systems, databases, and server-side functionality. Build scalable, secure, and maintainable applications with seamless communication between frontend and backend components.",
+      "deliverable": "- Complete frontend and backend applications\n- User authentication and authorization\n- REST API integration\n- Database connectivity and management\n- Admin dashboards and management panels\n- Application deployment and configuration"
     },
     {
-      "title": "Full-Stack Web Applications",
-      "description": "Build application interfaces and supporting logic within an agreed scope.",
-      "deliverable": "An implementation and a complete setup documentation.",
-      "technologies": [
-        "Frontend",
-        "APIs",
-        "backend"
-      ]
+      "title": "WordPress Development",
+      "description": "Build professional WordPress websites with customized themes, plugins, layouts, and functionality. Develop manageable, SEO-friendly, and responsive websites tailored to business requirements using WordPress and its ecosystem.",
+      "deliverable": "- Custom WordPress websites\n- Business and portfolio websites\n- WordPress theme customization\n- Plugin installation and integration\n- Elementor page development\n- Website migration and configuration"
     },
     {
-      "title": "Database Design and Integration",
-      "description": "Structure data and connect application features to a suitable database.",
-      "deliverable": "Schema planning and integration support.",
-      "technologies": [
-        "SQL",
-        "MySQL"
-      ]
+      "title": "Custom Software Development",
+      "description": "Design and develop customized software applications that solve specific business problems and automate operational workflows. Build reliable, scalable, and maintainable solutions based on functional requirements and business objectives.",
+      "deliverable": "- Custom business applications\n- Management and administration systems\n- Workflow automation solutions\n- CRUD-based applications\n- User authentication and role management\n- Software deployment and documentation"
     },
     {
-      "title": "API Integration",
-      "description": "Connect applications to an API when access and requirements are supplied.",
-      "deliverable": "A documented integration with appropriate error handling.",
-      "technologies": [
-        "HTTP",
-        "JSON",
-        "JavaScript"
-      ]
+      "title": "API Development & Integration",
+      "description": "Develop, integrate, and maintain APIs that enable secure communication between applications, databases, and third-party services. Build well-structured REST APIs with reliable data exchange, authentication, validation, and error handling.",
+      "deliverable": "- Custom REST API development\n- Third-party API integration\n- API authentication and authorization\n- JSON-based data communication\n- API documentation and testing\n- Backend service connectivity"
     },
     {
-      "title": "Bug Fixing and Maintenance",
-      "description": "Investigate reproducible issues and improve existing functionality.",
-      "deliverable": "Find and Fixing all the bugs and will give a summary of changes.",
-      "technologies": [
-        "Debugging",
-        "Git"
-      ]
+      "title": "Database Design & Integration",
+      "description": "Design, implement, and optimize database systems for efficient data storage, retrieval, and management. Develop structured database architectures, establish relationships, write optimized queries, and integrate databases with web applications and backend services.",
+      "deliverable": "- Database architecture and schema design\n- Entity Relationship Diagrams (ERD)\n- Database normalization\n- SQL queries and stored procedures\n- Database integration with applications\n- Query optimization and backup configuration"
     },
     {
-      "title": "Technical SEO",
-      "description": "Review technical foundations that affect crawlability and page understanding.",
-      "deliverable": "Analyse all the technical details and Prioritized technical recommendations.",
-      "technologies": [
-        "Metadata",
-        "semantic HTML"
-      ]
+      "title": "Website Maintenance & Bug Fixing",
+      "description": "Maintain, troubleshoot, and improve existing websites to ensure reliability, security, and smooth functionality. Identify and resolve technical issues, update website components, fix errors, and provide ongoing maintenance to keep websites running efficiently.",
+      "deliverable": "- Website error detection and resolution\n- Bug fixing and troubleshooting\n- Content and plugin updates\n- Security and compatibility checks\n- Broken link and functionality fixes\n- Regular maintenance and technical support"
     },
     {
       "title": "Performance Optimization",
-      "description": "Identify practical opportunities to improve page loading and responsiveness.",
-      "deliverable": "A prioritized list of changes and implementation where agreed.",
-      "technologies": [
-        "Performance audits",
-        "web fundamentals"
-      ]
+      "description": "Improve website speed, responsiveness, and overall performance through technical optimization and efficient resource management. Identify performance bottlenecks and implement improvements that enhance loading times, user experience, and website efficiency.",
+      "deliverable": "- Website speed optimization\n- Image and asset optimization\n- CSS and JavaScript optimization\n- Caching and compression configuration\n- Core Web Vitals improvements\n- Performance testing and reporting"
     },
     {
-      "title": "Digital Marketing",
-      "description": "Plan digital activities around defined audiences and goals.",
-      "deliverable": "A clear plan with agreed deliverables and requirements.",
-      "technologies": [
-        "Campaign planning",
-        "analytics"
-      ]
+      "title": "Technical SEO",
+      "description": "Improve website search engine accessibility, crawlability, and indexability through technical SEO implementation. Optimize website structure, metadata, URLs, sitemaps, structured data, and performance to help search engines understand and discover website content.",
+      "deliverable": "- Technical SEO audits\n- XML sitemap configuration\n- Robots.txt optimization\n- Meta tags and canonical URLs\n- Structured data and schema markup\n- Search engine indexing improvements"
     },
     {
-      "title": "Content and Social Media Strategy",
-      "description": "Plan useful content for relevant channels and audiences.",
-      "deliverable": "A content outline or publishing plan.",
-      "technologies": [
-        "Content planning",
-        "social platforms"
-      ]
+      "title": "Programming & Technical Training",
+      "description": "Provide structured programming instruction and practical technical training for students, beginners, and aspiring developers. Explain programming concepts from fundamentals to advanced topics through hands-on exercises, real-world examples, projects, and guided learning.",
+      "deliverable": "- Programming and development courses\n- Structured learning materials\n- Practical coding exercises\n- Hands-on projects and assignments\n- Technical assessments and quizzes\n- Project-based learning and guidance"
     },
     {
-      "title": "Technical Training",
-      "description": "Explain software and computer topics with structured examples.",
-      "deliverable": "Learning plan and teaching material agreed for the topic.",
-      "technologies": [
-        "Programming",
-        "web technologies"
-      ]
+      "title": "Technical Content & Educational Design",
+      "description": "Create accurate, structured, and engaging technical content that simplifies complex programming and technology concepts. Develop educational resources, tutorials, technical documentation, presentations, and visual learning materials designed to improve understanding and knowledge retention.",
+      "deliverable": "- Programming tutorials and technical articles\n- Technical documentation\n- Educational presentations and PPTs\n- Programming notes and study materials\n- Technical diagrams and infographics\n- Course content and learning resources"
+    },
+    {
+      "title": "Digital Marketing & Social Media Strategy",
+      "description": "Develop and execute digital marketing strategies that strengthen online presence, improve audience engagement, and support business growth. Plan content, manage social media platforms, optimize digital campaigns, and create consistent brand communication across online channels.",
+      "deliverable": "- Digital marketing strategy and planning\n- Social media content calendars\n- Social media account management\n- Content creation and optimization\n- Audience engagement strategies\n- Performance tracking and analytics"
     }
   ]
 }
