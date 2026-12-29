@@ -1,67 +1,159 @@
 {
   "items": [
     {
-      "role": "IT Trainer",
-      "organization": "Katyayani Institute of Computer Education (KICE)",
       "dates": "September 2026 – Present",
-      "location": "Ghaziabad, Uttar Pradesh, India · On-site",
-      "employment_type": "Full-time",
+      "technologies": [
+        "Python",
+        "Java",
+        "Full-Stack Development",
+        "JavaScript",
+        "Databases",
+        " Google Ads   Value Digital MarketingSEO",
+        "Google Ads",
+        "Digital Marketing"
+      ],
       "responsibilities": [
         "Teach programming, full-stack web development, digital marketing, and core computer science concepts through practical, project-based learning.",
         "Train students in Python, Java, JavaScript, front-end and back-end development, databases, and modern development tools.",
         "Guide students in SEO, social media marketing, Google Ads, content marketing, web analytics, and online branding.",
         "Help learners build real-world projects, develop problem-solving skills, and gain practical experience with industry-relevant tools."
       ],
-      "status": "Current role",
+      "employment_type": "Full-time",
       "url": "https://www.linkedin.com/company/135146549/",
+      "status": "Current role",
+      "organization": "Katyayani Institute of Computer Education (KICE)",
+      "location": "Ghaziabad, Uttar Pradesh, India · On-site",
+      "role": "IT Trainer"
+    },
+    {
+      "dates": "September 2026 – Present",
+      "technologies": [
+        "Meta Business Suite",
+        "Meta Ads Manager",
+        "Google Ads",
+        "Google Analytics",
+        "Canva",
+        "Social Media Marketing",
+        "Content Marketing",
+        "SEO"
+      ],
+      "responsibilities": [
+        "Manage and maintain the institute's social media presence across platforms, including Facebook, Instagram, YouTube, LinkedIn, and other digital channels.",
+        "Develop social media strategies, content calendars, promotional campaigns, and audience engagement plans to strengthen the institute's online presence.",
+        "Create, coordinate, and publish promotional content, educational posts, graphics, captions, videos, and marketing creatives.",
+        "Plan, launch, and manage paid advertising campaigns using Meta Ads and Google Ads to generate student inquiries, leads, and enrollment opportunities.",
+        "Monitor advertising performance, audience engagement, campaign reach, impressions, clicks, and lead generation.",
+        "Maintain consistent brand communication, optimize social media content, and support the institute's digital marketing objectives."
+      ],
+      "employment_type": "Full-time",
+      "url": "https://www.linkedin.com/company/135146549/",
+      "status": "Current role",
+      "organization": "Katyayani Institute of Computer Education (KICE)",
+      "location": "Ghaziabad, Uttar Pradesh, India · On-site",
+      "role": "Social Media Manager & Digital Marketing Specialist"
+    },
+    {
+      "dates": "December 2025 – August 2026",
       "technologies": [
         "Python",
         "Java",
-        "Full-Stack Development",
-        "Databases",
+        "Web Development",
+        "JavaScript",
+        "Google Analytics",
         "SEO",
         "Google Ads",
-        "Digital Marketing"
-      ]
-    },
-    {
-      "role": "Software Faculty",
-      "organization": "Indian Institute of Computer Science (IICS)",
-      "dates": "November 2025 – August 2026",
-      "location": "Nirman Vihar, Delhi, India · On-site",
-      "employment_type": "Full-time",
+        "Email Marketing"
+      ],
       "responsibilities": [
         "Taught programming, web development, core computer science, and digital marketing through practical, project-based learning.",
         "Covered Python, Java, JavaScript, web development tools, SEO, Google Ads, social media marketing, content marketing, Google Analytics, email marketing, and website optimization.",
         "Helped students apply theoretical knowledge, build projects, solve real-world problems, and prepare for technology and digital marketing careers."
       ],
-      "status": "Previous role",
+      "employment_type": "Full-time",
       "url": "https://www.linkedin.com/company/13297352/",
-      "technologies": [
-        "Programming",
-        "Web Development",
-        "Google Analytics",
-        "Email Marketing"
-      ]
+      "status": "Previous role",
+      "organization": "Indian Institute of Computer Science (IICS)",
+      "location": "Nirman Vihar, Delhi, India · On-site",
+      "role": "Software Faculty"
     },
     {
-      "role": "Student Volunteer",
-      "organization": "Indian Institute of Computer Science (IICS)",
       "dates": "May 2025 – November 2025",
-      "location": "Yamuna Vihar, Delhi, India",
-      "employment_type": "Internship",
-      "responsibilities": [
-        "Supported learners with programming, project guidance, and debugging in Python, Java, and web development.",
-        "Helped beginners understand core concepts, improve their code, and build confidence through hands-on learning."
-      ],
-      "status": "Previous role",
-      "url": "https://www.linkedin.com/company/13297352/",
       "technologies": [
         "Python",
         "Java",
         "Web Development",
+        "JavaScript",
         "Student Mentoring"
-      ]
+      ],
+      "responsibilities": [
+        "Supported learners with programming, project guidance, and debugging in Python, Java, and web development.",
+        "Helped beginners understand core concepts, improve their code, and build confidence through hands-on learning."
+      ],
+      "employment_type": "Internship",
+      "url": "https://www.linkedin.com/company/13297352/",
+      "status": "Previous role",
+      "organization": "Indian Institute of Computer Science (IICS)",
+      "location": "Yamuna Vihar, Delhi, India",
+      "role": "Student Volunteer"
+    },
+    {
+      "dates": "May 2025 – Present",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "React.js",
+        "Node.js",
+        "MySQL",
+        "WordPress",
+        "REST APIs",
+        "Git & GitHub"
+      ],
+      "responsibilities": [
+        "Work with part-time clients to understand their business requirements and deliver customized website development and software solutions.",
+        "Design and develop responsive websites, full-stack web applications, and dynamic business solutions using modern frontend and backend technologies.",
+        "Develop backend functionality, REST APIs, database architectures, authentication systems, and third-party integrations.",
+        "Build and customize WordPress websites, implement themes and plugins, and develop tailored website functionality.",
+        "Optimize website performance, improve user experience, troubleshoot technical issues, and implement technical SEO improvements.",
+        "Manage project requirements, development workflows, testing, deployment, and ongoing technical support."
+      ],
+      "employment_type": "Freelance / Part-time",
+      "url": "https://linkedin.com/in/codesbyabhay/",
+      "status": "Current role",
+      "organization": "Self-Employed",
+      "location": "Remote",
+      "role": "Freelance Software Developer & Full-Stack Developer"
+    },
+    {
+      "dates": "May 2025 – Present",
+      "technologies": [
+        "Meta Business Suite",
+        "Meta Ads Manager",
+        "Google Ads",
+        "Google Analytics",
+        "Google Search Console",
+        "Canva",
+        "SEO",
+        "Social Media Marketing",
+        "Content Marketing",
+        "Email Marketing"
+      ],
+      "responsibilities": [
+        "Manage social media accounts for part-time clients and help businesses establish and strengthen their online presence.",
+        "Develop digital marketing strategies, social media content calendars, brand communication plans, and promotional campaigns.",
+        "Create and manage social media content, including graphics, captions, promotional creatives, educational posts, and marketing materials.",
+        "Plan, launch, and optimize paid advertising campaigns through Meta Ads and Google Ads to improve audience reach, lead generation, and campaign performance.",
+        "Implement SEO strategies, content marketing, website optimization, and online branding activities to improve digital visibility.",
+        "Track marketing performance using analytics tools, evaluate campaign results, and identify opportunities for improvement."
+      ],
+      "employment_type": "Freelance / Part-time",
+      "url": "https://linkedin.com/in/codesbyabhay/",
+      "status": "Current role",
+      "organization": "Self-Employed",
+      "location": "Remote",
+      "role": "Freelance Digital Marketing & Social Media Manager"
     }
   ]
 }
